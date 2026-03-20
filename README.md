@@ -52,7 +52,7 @@ I’m an Electronics & Communication Engineering student with a growing interest
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/your-link  
+- 💼 LinkedIn: https://www.linkedin.com/in/aakrit-singh-58a1a627b/  
 - 📸 Instagram: @as_aakrit_singh_09  
 
 ---
